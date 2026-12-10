@@ -1,0 +1,36 @@
+{
+    "valid":[
+     {
+    "url":"https://www.saucedemo.com/",
+    "username":"standard_user",
+    "password":"secret_sauce"
+   } ,
+   {
+    "url":"https://www.saucedemo.com/",
+    "username":"problem_user",
+    "password":"secret_sauce"
+   } ,
+   {
+    "url":"https://www.saucedemo.com/",
+    "username":"performance_glitch_user",
+    "password":"secret_sauce"
+   }
+    ],
+    "invalid":[
+        {
+        "url":"https://www.saucedemo.com/",
+        "username":"",
+        "password":"secret_sauce"
+        },
+         {
+        "url":"https://www.saucedemo.com/",
+        "username":"standard_user",
+        "password":""
+        },
+        {
+        "url":"https://www.saucedemo.com/",
+        "username":"wronguser",
+        "password":"wrongpass"
+        }
+    ]
+}
